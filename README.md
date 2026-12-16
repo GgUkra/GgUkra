@@ -3,7 +3,7 @@
 -->
 
 <p align="center">
-  <img src="assets/station.svg" alt="GGUKRA station" width="100%">
+  <img src="assets/station-v2.svg" alt="GGUKRA station" width="100%">
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/line.svg" alt="line 01 · route" width="100%">
+  <img src="assets/route-v2.svg" alt="line 01 · route" width="100%">
 </p>
 
 <br>
@@ -54,5 +54,5 @@
 <br>
 
 <p align="center">
-  <img src="assets/end.svg" alt="end of the line" width="100%">
+  <img src="assets/end-v2.svg" alt="end of the line" width="100%">
 </p>
