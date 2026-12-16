@@ -3,14 +3,8 @@
 -->
 
 <p align="center">
-  <img src="assets/station-v2.svg" alt="GGUKRA station" width="100%">
+  <img src="assets/station-v3.svg" alt="GGUKRA station" width="100%">
 </p>
-
-<p align="center">
-  <sub>i watch more than i speak</sub>
-</p>
-
-<br>
 
 <p align="center">
   <img src="assets/route-v3.svg" alt="line 01 · route" width="100%">
