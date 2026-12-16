@@ -1,42 +1,41 @@
 <!--
-  ти подивився уважніше, ніж інші.
   you looked closer than most.
 -->
 
 <p align="center">
-  <img src="assets/station.svg" alt="GGUKRA — станція" width="100%">
+  <img src="assets/station.svg" alt="GGUKRA station" width="100%">
 </p>
 
 <p align="center">
-  <sub>спостерігаю більше, ніж говорю &nbsp;·&nbsp; i watch more than i speak</sub>
+  <sub>i watch more than i speak</sub>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="assets/line.svg" alt="лінія 01" width="100%">
+  <img src="assets/line.svg" alt="line 01 · route" width="100%">
 </p>
 
 <br>
 
-#### ── розклад &nbsp;<sub>/ timetable</sub>
+<p align="center">
+  <img src="assets/departures.svg" alt="departures" width="100%">
+</p>
 
-| лінія | напрямок | статус |
-|:---:|---|---|
-| `01` | **Коли світло** — telegram-бот про відключення світла · [сайт](https://ggukra.github.io/koli-svitlo/) · [бот](https://t.me/svitlomk_bot) | `у русі` |
-| `02` | **bot-server** — власний сервер, Ubuntu · systemd | `у русі` |
-| `03` | <img src="assets/redacted.svg" alt="засекречено" height="16"> | `будується` |
+<p align="center">
+  <sub>line 01 → <a href="https://ggukra.github.io/koli-svitlo/">website</a> · <a href="https://t.me/svitlomk_bot">open in telegram</a></sub>
+</p>
 
 <br>
 
-#### ── обладнання &nbsp;<sub>/ equipment</sub>
+#### ── equipment
 
 `python` &nbsp;`linux` &nbsp;`ubuntu` &nbsp;`bash` &nbsp;`git` &nbsp;`ssh` &nbsp;`systemd` &nbsp;`sqlite` &nbsp;`windows` &nbsp;`microcontrollers`
 
 <br>
 
 <details>
-<summary><b>── депо</b> &nbsp;<sub>/ depot · відкрити</sub></summary>
+<summary><b>── depot</b> &nbsp;<sub>open</sub></summary>
 <br>
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=GgUkra&show_icons=true&count_private=true&include_all_commits=true&hide_title=true&border_radius=6&bg_color=0c0d0e&text_color=d9d6cf&icon_color=c98b2b&border_color=1f2023" alt="stats">
@@ -45,15 +44,15 @@
 </details>
 
 <details>
-<summary><b>── службовий вхід</b> &nbsp;<sub>/ staff only</sub></summary>
+<summary><b>── staff only</b></summary>
 <br>
 <blockquote>
-<sub><i>«Ніхто не вільний, хто не владає собою.» — Епіктет</i></sub>
+<sub><i>“No man is free who is not master of himself.” — Epictetus</i></sub>
 </blockquote>
 </details>
 
 <br>
 
 <p align="center">
-  <img src="assets/end.svg" alt="поїзд далі не йде" width="100%">
+  <img src="assets/end.svg" alt="end of the line" width="100%">
 </p>
