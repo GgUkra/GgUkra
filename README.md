@@ -25,7 +25,7 @@
 |:---:|---|---|
 | `01` | **Коли світло** — telegram-бот про відключення світла · [сайт](https://ggukra.github.io/koli-svitlo/) · [бот](https://t.me/svitlomk_bot) | `у русі` |
 | `02` | **bot-server** — власний сервер, Ubuntu · systemd | `у русі` |
-| `03` | ██████████ | `будується` |
+| `03` | <img src="assets/redacted.svg" alt="засекречено" height="16"> | `будується` |
 
 <br>
 
