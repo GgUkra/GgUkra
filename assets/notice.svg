@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+<style>.n{font-family:'Helvetica Neue','Segoe UI',Arial,sans-serif} .s{font-family:Georgia,'Times New Roman',serif}</style>
+<rect width="1200" height="210" rx="6" fill="#0c0d0e" stroke="#26272a"/>
+<rect x="0" y="0" width="1200" height="6" fill="#c98b2b" opacity=".7"/>
+<text class="n" x="40" y="52" font-size="15" letter-spacing="5" fill="#7d7f80">NOTICE TO STAFF</text>
+<text class="s" x="40" y="112" font-size="34" font-style="italic" fill="#d9d6cf">“What stands in the way becomes the way.”</text>
+<text class="n" x="40" y="158" font-size="16" letter-spacing="4" fill="#7d7f80">— MARCUS AURELIUS</text>
+</svg>

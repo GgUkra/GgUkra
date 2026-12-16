@@ -13,29 +13,25 @@
 <br>
 
 <p align="center">
-  <img src="assets/route-v2.svg" alt="line 01 · route" width="100%">
+  <img src="assets/route-v3.svg" alt="line 01 · route" width="100%">
 </p>
 
 <br>
 
 <p align="center">
-  <img src="assets/departures.svg" alt="departures" width="100%">
-</p>
-
-<p align="center">
-  <sub>line 01 → <a href="https://ggukra.github.io/koli-svitlo/">website</a> · <a href="https://t.me/svitlomk_bot">open in telegram</a></sub>
+  <img src="assets/departures-v2.svg" alt="departures" width="100%">
 </p>
 
 <br>
 
-#### ── equipment
-
-`python` &nbsp;`linux` &nbsp;`ubuntu` &nbsp;`bash` &nbsp;`git` &nbsp;`ssh` &nbsp;`systemd` &nbsp;`sqlite` &nbsp;`windows` &nbsp;`microcontrollers`
+<p align="center">
+  <img src="assets/equipment.svg" alt="equipment" width="100%">
+</p>
 
 <br>
 
 <details>
-<summary><b>── depot</b> &nbsp;<sub>open</sub></summary>
+<summary><img src="assets/sign-depot.svg" alt="depot" height="54"></summary>
 <br>
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=GgUkra&show_icons=true&count_private=true&include_all_commits=true&hide_title=true&border_radius=6&bg_color=0c0d0e&text_color=d9d6cf&icon_color=c98b2b&border_color=1f2023" alt="stats">
@@ -44,11 +40,11 @@
 </details>
 
 <details>
-<summary><b>── staff only</b></summary>
+<summary><img src="assets/sign-staff.svg" alt="staff only" height="54"></summary>
 <br>
-<blockquote>
-<sub><i>“No man is free who is not master of himself.” — Epictetus</i></sub>
-</blockquote>
+<p align="center">
+  <img src="assets/notice.svg" alt="notice to staff" width="100%">
+</p>
 </details>
 
 <br>

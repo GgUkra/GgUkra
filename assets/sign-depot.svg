@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="72" viewBox="0 0 420 72">
+<style>.n{font-family:'Helvetica Neue','Segoe UI',Arial,sans-serif}</style>
+<rect width="420" height="72" rx="6" fill="#0c0d0e" stroke="#26272a"/>
+<rect x="18" y="14" width="44" height="44" rx="4" fill="#c98b2b"/><path d="M29 36 H50 M42 27 L51 36 L42 45" stroke="#0c0d0e" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="n" x="84" y="36" font-size="22" font-weight="700" letter-spacing="3" fill="#d9d6cf">DEPOT</text>
+<text class="n" x="84" y="56" font-size="12" letter-spacing="3" fill="#7d7f80">STATISTICS · TAP TO OPEN</text>
+</svg>

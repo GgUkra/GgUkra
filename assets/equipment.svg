@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<style>.n{font-family:'Helvetica Neue','Segoe UI',Arial,sans-serif} .m{font-family:'JetBrains Mono',Consolas,Menlo,monospace}</style>
+<rect width="1200" height="300" rx="6" fill="#0c0d0e" stroke="#1f2023"/>
+<rect x="40" y="34" width="44" height="44" rx="4" fill="#c98b2b"/>
+<text class="n" x="62" y="66" font-size="24" font-weight="700" fill="#0c0d0e" text-anchor="middle">E</text>
+<text class="n" x="104" y="56" font-size="24" font-weight="700" letter-spacing="3" fill="#d9d6cf">EQUIPMENT</text>
+<text class="n" x="104" y="78" font-size="15" letter-spacing="4" fill="#7d7f80">LOCKER ROOM · LEVEL -1</text>
+<rect x="40" y="110" width="212" height="62" rx="4" fill="#111214" stroke="#26272a"/>
+<text class="n" x="54" y="132" font-size="12" letter-spacing="2" fill="#4d4f51">01</text>
+<text class="m" x="54" y="157" font-size="19" fill="#d9d6cf">python</text>
+<circle cx="236" cy="126" r="3.5" fill="#c98b2b" opacity=".8"/>
+<rect x="267" y="110" width="212" height="62" rx="4" fill="#111214" stroke="#26272a"/>
+<text class="n" x="281" y="132" font-size="12" letter-spacing="2" fill="#4d4f51">02</text>
+<text class="m" x="281" y="157" font-size="19" fill="#d9d6cf">linux</text>
+<circle cx="463" cy="126" r="3.5" fill="#c98b2b" opacity=".8"/>
+<rect x="494" y="110" width="212" height="62" rx="4" fill="#111214" stroke="#26272a"/>
+<text class="n" x="508" y="132" font-size="12" letter-spacing="2" fill="#4d4f51">03</text>
+<text class="m" x="508" y="157" font-size="19" fill="#d9d6cf">ubuntu</text>
+<circle cx="690" cy="126" r="3.5" fill="#c98b2b" opacity=".8"/>
+<rect x="721" y="110" width="212" height="62" rx="4" fill="#111214" stroke="#26272a"/>
+<text class="n" x="735" y="132" font-size="12" letter-spacing="2" fill="#4d4f51">04</text>
+<text class="m" x="735" y="157" font-size="19" fill="#d9d6cf">bash</text>
+<circle cx="917" cy="126" r="3.5" fill="#c98b2b" opacity=".8"/>
+<rect x="948" y="110" width="212" height="62" rx="4" fill="#111214" stroke="#26272a"/>
+<text class="n" x="962" y="132" font-size="12" letter-spacing="2" fill="#4d4f51">05</text>
+<text class="m" x="962" y="157" font-size="19" fill="#d9d6cf">git</text>
+<circle cx="1144" cy="126" r="3.5" fill="#c98b2b" opacity=".8"/>
+<rect x="40" y="190" width="212" height="62" rx="4" fill="#111214" stroke="#26272a"/>
+<text class="n" x="54" y="212" font-size="12" letter-spacing="2" fill="#4d4f51">06</text>
+<text class="m" x="54" y="237" font-size="19" fill="#d9d6cf">ssh</text>
+<circle cx="236" cy="206" r="3.5" fill="#c98b2b" opacity=".8"/>
+<rect x="267" y="190" width="212" height="62" rx="4" fill="#111214" stroke="#26272a"/>
+<text class="n" x="281" y="212" font-size="12" letter-spacing="2" fill="#4d4f51">07</text>
+<text class="m" x="281" y="237" font-size="19" fill="#d9d6cf">systemd</text>
+<circle cx="463" cy="206" r="3.5" fill="#c98b2b" opacity=".8"/>
+<rect x="494" y="190" width="212" height="62" rx="4" fill="#111214" stroke="#26272a"/>
+<text class="n" x="508" y="212" font-size="12" letter-spacing="2" fill="#4d4f51">08</text>
+<text class="m" x="508" y="237" font-size="19" fill="#d9d6cf">sqlite</text>
+<circle cx="690" cy="206" r="3.5" fill="#c98b2b" opacity=".8"/>
+<rect x="721" y="190" width="212" height="62" rx="4" fill="#111214" stroke="#26272a"/>
+<text class="n" x="735" y="212" font-size="12" letter-spacing="2" fill="#4d4f51">09</text>
+<text class="m" x="735" y="237" font-size="19" fill="#d9d6cf">windows</text>
+<circle cx="917" cy="206" r="3.5" fill="#c98b2b" opacity=".8"/>
+<rect x="948" y="190" width="212" height="62" rx="4" fill="#111214" stroke="#26272a"/>
+<text class="n" x="962" y="212" font-size="12" letter-spacing="2" fill="#4d4f51">10</text>
+<text class="m" x="962" y="237" font-size="16" fill="#d9d6cf">microcontrollers</text>
+<circle cx="1144" cy="206" r="3.5" fill="#c98b2b" opacity=".8"/>
+</svg>
